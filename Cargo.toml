@@ -40,7 +40,7 @@ csv = { version = "1.4.0" }
 tracing = { version = "0.1.44", features = ["log"] }
 tracing-subscriber = { version = "0.3.23", default-features = false, features = ["fmt"] }
 sha2 = "0.11.0"
-zip = "8.6.0"
+zip = "9.1.2"
 chrono = "0.4.45"
 # `reader-asf` walks the ASF header objects. Without it every ASF-based file —
 # WMV, WMA, bare ASF — sniffs as the container alone, so a Windows Media video
@@ -49,7 +49,7 @@ file-format = { version = "0.29.0", features = ["reader-asf", "reader-ebml"] }
 yaml-rust2 = "0.13.0"
 regex = "1.13.1"
 strum_macros = "0.28.0"
-turso = { version = "0.7.0", default-features = false }
+turso = { version = "0.8.4", default-features = false }
 tokio = { version = "1.53.0", features = ["rt", "rt-multi-thread", "macros", "net", "time"] }
 aws-config = { version = "1.9.0", features = ["behavior-version-latest"] }
 aws-sdk-s3 = "1.138.1"
